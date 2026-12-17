@@ -107,3 +107,22 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+// Author-mark legend shown at the right end of the Publications heading
+#publications {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    column-gap: 1em;
+
+    // keep the scroll-offset pseudo-element on its own row, as in other headings
+    &:before {
+        flex-basis: 100%;
+    }
+}
+
+.pub-note {
+    font-size: .8rem;
+    font-weight: normal;
+}
