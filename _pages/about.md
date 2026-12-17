@@ -17,35 +17,55 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Master's student in Mechanical Engineering at **Seoul National University**, advised by Prof. Frank C. Park in the Robotics Laboratory. I received my B.S. in Mechanical Engineering and Computer Science and Engineering (double major, *summa cum laude*) from Seoul National University in 2025.
+I am a Master's student in Mechanical Engineering at **Seoul National University**, advised by Prof. Frank C. Park in the Robotics Laboratory. I received my B.S. in Mechanical Engineering and Computer Science and Engineering (double major) from Seoul National University in 2025.
 
-My research focuses on **robot learning for manipulation**. I am interested in how generative policies (diffusion, flow matching) can exploit the structure that robot systems already possess, such as SE(3) geometry, symmetry, and task context, rather than relearning it from data, and in making such methods hold up on real robots, especially in compliant, contact-rich manipulation.
+I work on learning methods that exploit the structure of the underlying system, with a particular focus on **robotic manipulation**. One direction is building symmetries such as SE(3) equivariance and permutation invariance into policies and learning algorithms. Another is learning latent representations that respect the geometry inherent in robot data.
 
-I have worked on SE(3)-equivariant diffusion sampling, memory architectures for contextual MDPs, vision-language-action models with variable compliance, and distillation for data-efficient policy learning.
+My recent work includes invariant value functions for equivariant diffusion sampling, permutation-invariant memory for contextual MDPs, and vision-language-action models with variable compliance for contact-rich manipulation.
 
 **I am applying to PhD programs starting in Fall 2027.** Feel free to reach out via email!
 
 
 # News
-- *2026.11*: Our team ranked in the top 15 of the **NVIDIA V2D Challenge (Track 3)** and was invited to present our contact-simulation approach at the CoRL 2026 tutorial.
-- *2026.09*: **CompVLA** is accepted to **CoRL 2026**.
-- *2026.09*: Teaching assistant for *Introduction to Robotics* at SNU, with all sessions held in English.
-- *2026.05*: **MATE** is released on [arXiv](https://arxiv.org/abs/2605.17431).
-- *2026.01*: **Value Gradient Sampler** is accepted to **AISTATS 2026**.
-- *2025.09*: Started my M.S. at Seoul National University.
+- *2026.12*: Two papers, [**MATE**](https://arxiv.org/abs/2605.17431) and **Student as Strong as Teacher**, were accepted to **ICLR 2027**.
+- *2026.11*: Our team placed in the top 15 of the **NVIDIA V2D Challenge (Track 3)**, and our contact-simulation approach was presented as an invited **spotlight** talk at a CoRL 2026 tutorial.
+- *2026.09*: [**CompVLA**](https://compvla.github.io/) was accepted to **CoRL 2026**.
+- *2026.09*: I am a teaching assistant for *Introduction to Robotics* at SNU this fall, leading weekly sessions in English.
+- *2026.05*: The **MATE** preprint is now on [arXiv](https://arxiv.org/abs/2605.17431).
+- *2026.01*: [**Value Gradient Sampler**](https://proceedings.mlr.press/v300/hwang26a.html) was accepted to **AISTATS 2026**.
+- *2025.09*: I started my M.S. at Seoul National University, advised by Prof. Frank C. Park.
 
 
-# Publications
-<sup>\*</sup> equal contribution, <sup>†</sup> corresponding author
+# Publications <span class="pub-note"><sup>\*</sup> equal contribution, <sup>†</sup> corresponding author</span> {#publications}
 
 ## Conference Papers
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027 (Accepted)</div><img src='images/mate.png' alt="MATE" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**MATE: Solving Contextual Markov Decision Processes with Memory of Accumulated Transition Embeddings**](https://arxiv.org/abs/2605.17431)
+
+Himchan Hwang, **Hyeokju Jeong**, Gene Chung, Seungyeon Kim, Sangwoong Yoon<sup>†</sup>, Frank C. Park<sup>†</sup>
+
+[**arXiv**](https://arxiv.org/abs/2605.17431)
+- A permutation-invariant memory architecture that aggregates transition embeddings to infer the context of contextual MDPs.
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027 (Accepted)</div><img src='images/SynKD_wide.png' alt="SynKD" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Student as Strong as Teacher: Scaling Synthetic Data in Knowledge Distillation of Classifiers**<br>
+  Taegyun Ahn<sup>\*</sup>, Sehee Kweon<sup>\*</sup>, Sanghoon Lee<sup>\*</sup>, **Hyeokju Jeong**, Himchan Hwang, Frank C. Park<sup>†</sup>, Sangwoong Yoon<sup>†</sup>. 
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CoRL 2026</div><img src='images/compvla.png' alt="CompVLA" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [**CompVLA: A Variable Compliance Vision-Language-Action Model for Contact-rich Manipulation**](https://openreview.net/forum?id=9SnXCYklB0)
 
-Jongmin Kim<sup>\*</sup>, Junsu Ha<sup>\*</sup>, Che-Sang Park<sup>\*</sup>, Minchang Song, **Hyeokju Jeong**, Himchan Hwang, Jianlong Fu<sup>†</sup>, Frank C. Park<sup>†</sup>
+Jongmin Kim<sup>\*</sup>, Junsu Ha<sup>\*</sup>, Che-Sang Park<sup>\*</sup>, Minchang Song, **Hyeokju Jeong**, Himchan Hwang, Jianlong Fu, Frank C. Park<sup>†</sup>
 
 [**Project Page**](https://compvla.github.io/) | [**Paper**](https://openreview.net/forum?id=9SnXCYklB0) | [**arXiv**](https://arxiv.org/abs/2609.23614)
 - A VLA model that predicts variable compliance alongside actions for contact-rich manipulation on a real robot.
@@ -64,22 +84,7 @@ Himchan Hwang<sup>\*</sup>, **Hyeokju Jeong<sup>\*</sup>**, Dong Kyu Shin<sup>\*
 </div>
 </div>
 
-## Preprints and Papers Under Review
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/mate.png' alt="MATE" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[**MATE: Solving Contextual Markov Decision Processes with Memory of Accumulated Transition Embeddings**](https://arxiv.org/abs/2605.17431)
-
-Himchan Hwang, **Hyeokju Jeong**, Gene Chung, Seungyeon Kim, Sangwoong Yoon<sup>†</sup>, Frank C. Park<sup>†</sup>
-
-[**arXiv**](https://arxiv.org/abs/2605.17431)
-- A permutation-invariant memory architecture that aggregates transition embeddings to infer the context of contextual MDPs.
-</div>
-</div>
-
-- **Student as Strong as Teacher: Scaling Synthetic Data in Knowledge Distillation of Classifiers**<br>
-  Taegyun Ahn<sup>\*</sup>, Sehee Kweon<sup>\*</sup>, Sanghoon Lee<sup>\*</sup>, **Hyeokju Jeong**, Himchan Hwang, Frank C. Park<sup>†</sup>, Sangwoong Yoon<sup>†</sup>. *Under review*
+<!-- ## Preprints and Papers Under Review -->
 
 
 # Research Experience
@@ -88,7 +93,7 @@ Himchan Hwang, **Hyeokju Jeong**, Gene Chung, Seungyeon Kim, Sangwoong Yoon<sup>
 - *2026.09 - 2026.11*, **NVIDIA Video to Data (V2D) Challenge, Track 3**<br>
   Team member. Built parts of a pipeline from egocentric human video to robot manipulation policy: stereo depth estimation (FoundationStereo), frame selection for object reconstruction (SAM 3D, MV-SAM3D), and torsional friction in the simulation contact model to fix grasp failures on thin objects.
 - *2024.01 - 2024.12*, **Robot Vision Laboratory, Seoul National University** (Advisor: Prof. Jongwoo Lim)<br>
-  Undergraduate Research Intern. View-dependent appearance modeling in 3D Gaussian Splatting; SLAM-coupled reconstruction of time-varying scenes.
+  Undergraduate Research Intern. View-dependent appearance modeling in 3D Gaussian Splatting
 - *2023.02 - 2023.06*, **AI-driven Simulation and Design Laboratory, Seoul National University** (Advisor: Prof. Do-Nyun Kim)<br>
   Undergraduate Researcher. Anomaly detection with convolutional autoencoders.
 
